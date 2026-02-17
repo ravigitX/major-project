@@ -1,0 +1,6 @@
+flask
+waitress
+numpy
+pandas
+scikit-learn
+hmmlearn
