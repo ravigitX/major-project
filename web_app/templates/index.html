@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hybrid Movie Recommender</title>
+</head>
+<body>
+    <h1>Sequential Hybrid Movie Recommender</h1>
+
+    <form method="POST">
+        <label>Enter User ID:</label>
+        <input type="number" name="user_id" required>
+        <button type="submit">Recommend</button>
+    </form>
+
+    {% if recommendations %}
+        <h2>Top Recommendations:</h2>
+        <ul>
+            {% for movie_id, title, score in recommendations %}
+                <li>{{ title }} (Score: {{ score }})</li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+
+</body>
+</html>
